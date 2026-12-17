@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>Gemify — Toko top-up otomatis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Gemify dashboard"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 2 12 9-12 19L4 11 16 2Z"/><path d="m4 11 12 2 12-2M16 13v17M10 6l6 7 6-7"/></svg></span><span>gemify<span class="brand-dot">.</span><small>RESELLER STUDIO</small></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <button class="store-switch"><span class="store-avatar">R</span><span><b>RMStore</b><small>rmstore.gemify.id</small></span><span class="chevron">⌄</span></button>
+      <nav class="main-nav" aria-label="Navigasi dashboard">
+        <div class="nav-heading">MENU UTAMA</div>
+        <a href="#dashboard" class="nav-link active" data-page="dashboard"><span class="nav-icon">▦</span>Ringkasan</a>
+        <a href="#orders" class="nav-link" data-page="orders"><span class="nav-icon">▤</span>Pesanan<span class="nav-badge">4</span></a>
+        <a href="#products" class="nav-link" data-page="products"><span class="nav-icon">◈</span>Produk & harga</a>
+        <a href="#reports" class="nav-link" data-page="reports"><span class="nav-icon">⌁</span>Laporan</a>
+        <div class="nav-heading second-heading">TOKO SAYA</div>
+        <a href="#store" class="nav-link" data-page="store"><span class="nav-icon">◫</span>Preview toko</a>
+        <a href="#settings" class="nav-link" data-page="settings"><span class="nav-icon">⚙</span>Pengaturan</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><div class="help-icon">✳</div><b>Butuh bantuan?</b><p>Temukan cara mengelola toko Gemify.</p><a href="#help">Buka pusat bantuan <span>↗</span></a></div><button class="profile"><span class="profile-avatar">RM</span><span><b>RMStore</b><small>Paket Pemula · Demo</small></span><span class="more">···</span></button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-brand"><span class="brand-mark"><svg viewBox="0 0 32 32"><path d="m16 2 12 9-12 19L4 11 16 2Z"/><path d="m4 11 12 2 12-2M16 13v17"/></svg></span>gemify<span class="brand-dot">.</span></button><div class="breadcrumb"><span>Workspace</span><span class="crumb-sep">/</span><b id="crumbTitle">Ringkasan</b></div><div class="top-actions"><span class="demo-pill"><i></i> MODE DEMO</span><button class="icon-button" aria-label="Notifikasi">♧<i class="notification-dot"></i></button><span class="top-avatar">DS</span></div></header>
+      <section class="page-content" id="dashboardPage">
+        <div class="welcome-row"><div><p class="date-line">SELASA, 18 JUNI 2026 <span>·</span> SELAMAT DATANG KEMBALI</p><h1>Ringkasan toko<span class="title-period">.</span></h1><p class="welcome-copy">Pantau aktivitas RMStore hari ini.</p></div><div class="welcome-actions"><button class="button button-quiet" id="shareStore"><span>↗</span> Bagikan toko</button><button class="button button-primary" id="openStore"><span>▣</span> Lihat toko</button></div></div>
+        <div class="demo-notice"><span class="notice-icon">i</span><div><b>Ini adalah pratinjau dengan data simulasi.</b><span>Belum ada pembayaran atau pesanan sungguhan yang diproses.</span></div><button aria-label="Tutup pemberitahuan" id="dismissNotice">×</button></div>
+        <div class="section-head"><div><h2>Performa toko</h2><span class="section-sub">Ringkasan aktivitas tokomu</span></div><button class="period-select">7 hari terakhir <span>⌄</span></button></div>
+        <div class="metrics-grid"><article class="metric-card revenue-card"><div class="metric-top"><span>Total omzet</span><span class="metric-icon violet-icon">↗</span></div><strong>Rp 1.450.000</strong><div class="metric-foot"><span class="trend positive">↑ 12,8%</span><span>dari minggu lalu</span><svg class="sparkline" viewBox="0 0 100 28" preserveAspectRatio="none"><path d="M1 22 C12 21 12 16 23 19S38 10 49 15 62 18 72 8 88 11 99 2"/></svg></div></article>
+          <article class="metric-card"><div class="metric-top"><span>Pesanan berhasil</span><span class="metric-icon cyan-icon">✓</span></div><strong>38 <small>pesanan</small></strong><div class="metric-foot"><span class="trend positive">↑ 8,3%</span><span>dari minggu lalu</span><div class="mini-bars"><i style="height:40%"></i><i style="height:60%"></i><i style="height:48%"></i><i style="height:78%"></i><i style="height:55%"></i><i style="height:100%"></i><i style="height:74%"></i></div></div></article>
+          <article class="metric-card"><div class="metric-top"><span>Estimasi laba</span><span class="metric-icon lime-icon">↗</span></div><strong>Rp 186.500</strong><div class="metric-foot"><span class="trend positive">↑ 6,2%</span><span>dari minggu lalu</span><div class="metric-note">Margin rata-rata <b>12,9%</b></div></div></article></div>
+        <div class="dashboard-grid"><section class="panel orders-panel"><div class="panel-heading"><div><h2>Pesanan terbaru</h2><p>Aktivitas transaksi tokomu</p></div><a href="#orders" class="text-link" data-nav="orders">Lihat semua <span>→</span></a></div><div class="orders-table-wrap"><table><thead><tr><th>PELANGGAN</th><th>PRODUK</th><th>TOTAL</th><th>STATUS</th><th>WAKTU</th></tr></thead><tbody>
+            <tr><td><div class="customer"><span class="game-chip ml">ML</span><span><b>Rizky A.</b><small>#GMF-240618</small></span></div></td><td>86 Diamonds</td><td class="price">Rp 22.500</td><td><span class="status status-done"><i></i>Selesai</span></td><td class="time">10:42</td></tr>
+            <tr><td><div class="customer"><span class="game-chip ff">FF</span><span><b>Rido.</b><small>#GMF-240617</small></span></div></td><td>140 Diamonds</td><td class="price">Rp 19.800</td><td><span class="status status-process"><i></i>Diproses</span></td><td class="time">10:36</td></tr>
+            <tr><td><div class="customer"><span class="game-chip pb">PUBG</span><span><b>Fajar R.</b><small>#GMF-240616</small></span></div></td><td>60 UC</td><td class="price">Rp 16.500</td><td><span class="status status-wait"><i></i>Menunggu</span></td><td class="time">10:21</td></tr>
+            <tr><td><div class="customer"><span class="game-chip ml">ML</span><span><b>Intan S.</b><small>#GMF-240615</small></span></div></td><td>257 Diamonds</td><td class="price">Rp 64.000</td><td><span class="status status-done"><i></i>Selesai</span></td><td class="time">09:58</td></tr>
+          </tbody></table></div><div class="mobile-order-list"><article><div class="customer"><span class="game-chip ml">ML</span><span><b>Rizky A.</b><small>#GMF-240618 · 86 Diamonds</small></span></div><div class="mobile-order-foot"><span class="price">Rp 22.500</span><span class="status status-done"><i></i>Selesai</span></div></article><article><div class="customer"><span class="game-chip ff">FF</span><span><b>Rido.</b><small>#GMF-240617 · 140 Diamonds</small></span></div><div class="mobile-order-foot"><span class="price">Rp 19.800</span><span class="status status-process"><i></i>Diproses</span></div></article><article><div class="customer"><span class="game-chip pb">PUBG</span><span><b>Fajar R.</b><small>#GMF-240616 · 60 UC</small></span></div><div class="mobile-order-foot"><span class="price">Rp 16.500</span><span class="status status-wait"><i></i>Menunggu</span></div></article></div></section>
+          <aside class="side-stack"><section class="panel store-panel"><div class="panel-heading"><div><h2>Toko kamu</h2><p>Siap dikunjungi kapan saja</p></div><span class="live-indicator"><i></i>Aktif</span></div><div class="store-preview"><div class="preview-top"><span class="preview-gem">◇</span><span>rmstore<span>.gemify.id</span></span><span class="preview-menu">···</span></div><div class="preview-cover"><div class="cover-orbit orbit-one"></div><div class="cover-orbit orbit-two"></div><div class="cover-content"><span>TOP-UP GAME</span><b>Play more.<br>Worry less.</b><small>RMSTORE</small></div><div class="cover-spark">✦</div></div><div class="preview-bottom"><span>Storefront preview</span><button id="previewStore">Buka preview ↗</button></div></div></section>
+          <section class="panel quick-panel"><h2>Langkah berikutnya</h2><a href="#products" data-nav="products"><span class="quick-icon">◈</span><span><b>Atur harga produk</b><small>Sesuaikan margin keuntunganmu</small></span><span class="quick-arrow">→</span></a><a href="#store" data-nav="store"><span class="quick-icon cyan-quick">✦</span><span><b>Personalisasi toko</b><small>Buat toko makin terasa milikmu</small></span><span class="quick-arrow">→</span></a></section></aside></div>
+        <footer class="page-footer"><span>© 2026 Gemify Studio</span><span><i></i>Semua sistem berjalan normal</span></footer>
+      </section>
+      <section class="page-content secondary-page" id="secondaryPage" hidden><div class="welcome-row"><div><p class="date-line">RMSTORE <span>·</span> WORKSPACE</p><h1 id="secondaryTitle">Pesanan<span class="title-period">.</span></h1><p class="welcome-copy" id="secondaryCopy"></p></div><button class="button button-primary" id="secondaryAction">Aksi utama</button></div><div class="demo-notice"><span class="notice-icon">i</span><div><b>Data simulasi untuk review desain.</b><span>Fitur ini belum terhubung ke database atau sistem transaksi sungguhan.</span></div></div><div class="secondary-content" id="secondaryContent"></div></section>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="Navigasi mobile"><a href="#dashboard" class="mobile-nav-item active" data-page="dashboard"><span>▦</span>Ringkasan</a><a href="#orders" class="mobile-nav-item" data-page="orders"><span>▤</span>Pesanan</a><a href="#products" class="mobile-nav-item" data-page="products"><span>◈</span>Produk</a><a href="#store" class="mobile-nav-item" data-page="store"><span>◫</span>Toko</a><a href="#reports" class="mobile-nav-item" data-page="reports"><span>⌁</span>Laporan</a></nav>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
